@@ -1,1 +1,1 @@
-print('Project initialiazation script')
+print('hello git')

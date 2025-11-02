@@ -1,1 +1,1 @@
-### Student Git Lab Project
+Initialize project setup
